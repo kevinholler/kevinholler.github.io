@@ -1,5 +1,7 @@
 /*
-  The book — everything the public book page says, in one place.
+  The book — everything the book page says, in one place. The page is
+  hidden until launch (see README.md → "Going public"), but write every
+  word as if it were public: it will be.
 
   ── Rules for anything on this page (from the book's README) ──────────
   The book's planning files are private working notes, not website copy.

@@ -19,6 +19,11 @@ import portrait from '../../assets/portrait/kevin-holler.jpg';
   The book page. Its URL is the book's title, set once in src/data/book.ts
   (`slug`), so a new title is a one-line change. /book/ redirects here.
 
+  HIDDEN for now, like the rest of the rebuild: noindex (the Reading
+  layout's default), out of the sitemap, disallowed in robots.txt, and
+  not linked from the homepage. To launch it, pass `indexed` to Reading
+  and see README.md → "Going public".
+
   One job: turn a visit into a subscriber. The shape follows a strong book
   landing page, adapted for a book that isn't out:
 
@@ -55,7 +60,6 @@ const partSpans = parts.map((p) => {
   title={`${book.title}: ${book.subtitle} — Kevin Holler`}
   description={description}
   here="book"
-  indexed
   image={cover}
   imageAlt={coverAlt}
 >
